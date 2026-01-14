@@ -1,0 +1,303 @@
+:root{
+    --color-primario: #0D1B2A;
+    --color-secundario: #0096C7;
+    --color-acent: #046c8e;
+    --color-bg: #F1F1F1;
+    --color-tex: #FFFFFF;
+    --tex: #0D1B2A;
+    --radius: 10px;
+    --transition: all 0.3s ease;
+    --font-size: 16px;
+}
+
+/* rest */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--tex);
+    line-height: 1.6;
+}
+/* Configuracion General */
+.btn{
+    background-color: var(--color-acent);
+    color: #FFF;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border-radius: var(--radius);
+}
+
+.btn:hover{
+    background: var(--color-secundario);
+}
+
+/* Encabezado */
+.header-container{
+    background-color: var(--color-primario);
+    color:var(--color-tex);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1.5rem;
+    height: 60px;
+}
+.menu .menu-container{
+    display: flex;
+    gap: 2rem;
+}
+
+.menu .menu-container .menu-item{
+    list-style: none;
+}
+ .menu-item a{
+    text-decoration: none;
+    color: var(--color-bg);
+ }
+
+ .menu-item a:hover{
+    color: var(--color-acent);
+ }
+
+ /* hero */
+ .hero{
+    background: url(/WhatsApp Image 2025-12-03 at 8.34.43 P.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    color: var(--color-tex);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+ }
+
+.hero-container{
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: var(--radius);
+    padding: 1.2rem 1.5rem;
+ }
+
+ .hero-container p{
+    margin-bottom: 1.5rem;
+ }
+/* Productos */
+
+.Productos {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.Productos h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+
+.grid-producto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.producto {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+    padding-bottom: 1.5rem;
+}
+
+
+.producto img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.producto h3 {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+
+.producto p {
+    color: var(--color-secundario); 
+    font-weight: bold;
+    margin: 0.5rem 0;
+    font-size: 1rem;
+}
+
+
+.producto button {
+    background: var(--color-secundario); 
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 0.5rem;
+}
+
+.producto button:hover {
+    background: var(--color-primario); 
+}
+
+
+ /* section offertas */
+
+ .ofertas{
+    background: url(/image/bg02.jpg) center/cover no-repeat;
+    height: 60vh;
+}
+
+
+/sobre - pagina/
+.sobre_pg {
+    max-width: 700px;
+    margin: 80px auto;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.sobre_pg h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #111;
+}
+
+.sobre_pg p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/productos destacados/
+.prod_desta {
+    max-width: 1200px;
+    margin: 60px auto;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.prod_desta h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.grid-prod_desta {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.img-pd {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding-bottom: 20px;
+}
+
+.img-pd img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.img-pd h3 {
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.precio {
+    display: block;
+    margin-top: 5px;
+    color: var(--color-secundario);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.estrellas {
+    font-size: 20px;
+    color: #FDCC0D;
+    margin-top: 8px;
+}
+
+.footer{
+    background-color: var(--color-primario);
+    color: var(--color-text);
+    padding: 3rem 2rem 1.5rem;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+}
+
+.footer-container{
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    justify-content: space-between;
+}
+
+.footer-col{
+    flex: 1 1 220px;
+}
+
+.footer-logo{
+    margin-bottom: 0.5rem;
+}
+
+.footer p{
+    margin-bottom: 0.4rem;
+}
+
+.footer a{
+    color: var(--color-text);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer a:hover{
+    color: var(--color-accent);
+}
+
+.footer-titulo{
+    color: var(--color-accent);
+    margin-bottom: 0.8rem;
+}
+
+.footer-links{
+    list-style: none;
+}
+
+.footer-links li{
+    margin-bottom: 0.35rem;
+}
+
+
+/* línea inferior */
+.footer-bottom{
+    max-width: 1100px;
+    margin: 2rem auto 0;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+    font-size: 0.8rem;
+}
